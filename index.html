@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leegend Muscle Factory | Premium Fitness Experience</title>
+    
+    <!-- Premium Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600;700&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Premium Cursor -->
+    <div class="cursor-dot" data-cursor></div>
+    <div class="cursor-outline" data-cursor></div>
+
+    <!-- Sticky Navigation -->
+    <nav class="premium-nav">
+        <a href="#home" class="logo hover-target">
+            <span class="logo-text">Leegend</span> <span class="logo-accent">Muscle Factory</span>
+        </a>
+        <div class="nav-links">
+            <a href="#home" class="hover-target">Home</a>
+            <a href="#gallery" class="hover-target">The Arena</a>
+            <a href="#diet" class="hover-target">Nutrition Protocol</a>
+            <a href="#anatomy" class="hover-target">Body Focus</a>
+            <a href="#equipment" class="hover-target">Equipment</a>
+            <a href="#techniques" class="hover-target">Techniques</a>
+            <a href="#contact" class="hover-target">Contact</a>
+        </div>
+        <div class="mobile-menu-btn hover-target">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <h2 class="sub-heading">Welcome to the elite tier</h2>
+            <h1 class="main-heading">Forge Your <span>Ultimate</span> Physique</h1>
+            <p class="hero-description">State-of-the-art equipment, elite-level coaching, and an uncompromising atmosphere. Step into the future of fitness at Leegend Muscle Factory.</p>
+            <div class="hero-buttons">
+                <a href="#anatomy" class="btn btn-primary hover-target">Start Training</a>
+                <a href="#contact" class="btn btn-outline hover-target">Join The Legacy</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="mouse"><div class="wheel"></div></div>
+        </div>
+    </section>
+
+    <!-- Gym Gallery Section -->
+    <section id="gallery" class="gallery-section dark-bg">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>The <span>Arena</span></h2>
+                <p>Explore our premium high-end facility designed for true athletes.</p>
+            </div>
+            <div class="gallery-masonry reveal">
+                <!-- Using the user's images -->
+                <div class="gallery-item tall hover-target"><img src="2.jpg" alt="Gym Floor"><div class="overlay"><h3>Main Floor</h3></div></div>
+                <div class="gallery-item hover-target"><img src="4.jpg" alt="Cardio Zone"><div class="overlay"><h3>Cardio Zone</h3></div></div>
+                <div class="gallery-item hover-target"><img src="5.jpg" alt="MMA Cage"><div class="overlay"><h3>MMA Octagon</h3></div></div>
+                <div class="gallery-item wide hover-target"><img src="8.jpg" alt="Free Weights"><div class="overlay"><h3>Iron Sanctuary</h3></div></div>
+                <div class="gallery-item hover-target"><img src="9.jpg" alt="Zumba Studio"><div class="overlay"><h3>Studio Classes</h3></div></div>
+                <div class="gallery-item hover-target"><img src="1.jpg" alt="Crossfit"><div class="overlay"><h3>CrossFit Rig</h3></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7-Day Diet Planner Section -->
+    <section id="diet" class="diet-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Elite <span>Nutrition</span> Protocol</h2>
+                <p>A full 7-day comprehensive diet plan to fuel your gains and accelerate recovery.</p>
+            </div>
+            
+            <div class="diet-tabs-container reveal">
+                <div class="diet-type-toggles">
+                    <button class="type-btn active hover-target" data-type="veg">Vegetarian Muscle</button>
+                    <button class="type-btn hover-target" data-type="nonveg">Non-Veg Powerhouse</button>
+                </div>
+
+                <!-- VEG PLAN -->
+                <div id="plan-veg" class="diet-plan-content active">
+                    <div class="day-selector">
+                        <button class="day-btn active hover-target" data-day="v1">Day 1</button>
+                        <button class="day-btn hover-target" data-day="v2">Day 2</button>
+                        <button class="day-btn hover-target" data-day="v3">Day 3</button>
+                        <button class="day-btn hover-target" data-day="v4">Day 4</button>
+                        <button class="day-btn hover-target" data-day="v5">Day 5</button>
+                        <button class="day-btn hover-target" data-day="v6">Day 6</button>
+                        <button class="day-btn hover-target" data-day="v7">Day 7</button>
+                    </div>
+
+                    <div class="day-details">
+                        <!-- Veg Day 1 -->
+                        <div class="day-card active" id="v1">
+                            <h3>Day 1: Plant Power</h3>
+                            <ul>
+                                <li><strong>Breakfast:</strong> Oatmeal cooked with soy milk, 1 scoop plant protein, mixed berries, and chia seeds.</li>
+                                <li><strong>Mid-Morning:</strong> Handful of almonds and an apple.</li>
+                                <li><strong>Lunch:</strong> Quinoa bowl with grilled tofu, roasted sweet potatoes, and steamed broccoli.</li>
+                                <li><strong>Pre-Workout:</strong> Banana with 1 tbsp peanut butter.</li>
+                                <li><strong>Post-Workout:</strong> Plant protein shake with water.</li>
+                                <li><strong>Dinner:</strong> Lentil soup (Dal) with brown rice and a large spinach salad.</li>
+                            </ul>
+                        </div>
+                        <!-- Veg Day 2 -->
+                        <div class="day-card" id="v2">
+                            <h3>Day 2: Endurance Fuel</h3>
+                            <ul>
+                                <li><strong>Breakfast:</strong> Tofu scramble with spinach, tomatoes, and 2 slices whole-wheat toast.</li>
+                                <li><strong>Mid-Morning:</strong> Greek yogurt (if dairy allowed) or coconut yogurt with flaxseeds.</li>
+                                <li><strong>Lunch:</strong> Chickpea and mixed bean salad with olive oil dressing.</li>
+                                <li><strong>Pre-Workout:</strong> Rice cakes with almond butter.</li>
+                                <li><strong>Post-Workout:</strong> Soy milk smoothie with oats and a date.</li>
+                                <li><strong>Dinner:</strong> Paneer or Seitan stir-fry with mixed bell peppers and quinoa.</li>
+                            </ul>
+                        </div>
+                        <!-- Veg Day 3 -->
+                        <div class="day-card" id="v3">
+                            <h3>Day 3: Strength Builder</h3>
+                            <ul>
+                                <li><strong>Breakfast:</strong> High-protein moong dal chilla (pancakes) with mint chutney.</li>
+                                <li><strong>Mid-Morning:</strong> Handful of walnuts and a pear.</li>
+                                <li><strong>Lunch:</strong> Soya chunk curry with brown rice and side salad.</li>
+                                <li><strong>Pre-Workout:</strong> Black coffee and a small sweet potato.</li>
+                                <li><strong>Post-Workout:</strong> Plant protein shake.</li>
+                                <li><strong>Dinner:</strong> Mixed vegetable stew with whole-wheat roti.</li>
+                            </ul>
+                        </div>
+                        <!-- Veg Day 4 to 7 omitted for brevity in raw text, but structured the same -->
+                        <div class="day-card" id="v4"><h3>Day 4: Core Recovery</h3><ul><li><strong>Breakfast:</strong> Smoothie bowl (banana, spinach, protein powder, topped with pumpkin seeds).</li><li><strong>Lunch:</strong> Whole-wheat pasta with lentil bolognese.</li><li><strong>Dinner:</strong> Grilled tempeh with asparagus and quinoa.</li></ul></div>
+                        <div class="day-card" id="v5"><h3>Day 5: Hypertrophy Fuel</h3><ul><li><strong>Breakfast:</strong> Overnight oats with chia and almond milk.</li><li><strong>Lunch:</strong> Black bean wrap with avocado and salsa.</li><li><strong>Dinner:</strong> Palak paneer (or tofu) with multigrain roti.</li></ul></div>
+                        <div class="day-card" id="v6"><h3>Day 6: Clean Energy</h3><ul><li><strong>Breakfast:</strong> Poha with peanuts and a side of protein shake.</li><li><strong>Lunch:</strong> Rajma (kidney bean) curry with brown rice.</li><li><strong>Dinner:</strong> Roasted chickpeas with mixed green salad and olive oil.</li></ul></div>
+                        <div class="day-card" id="v7"><h3>Day 7: Re-feed & Rest</h3><ul><li><strong>Breakfast:</strong> Protein pancakes with sugar-free maple syrup.</li><li><strong>Lunch:</strong> Large mixed vegetable biryani with soy chunks.</li><li><strong>Dinner:</strong> Light moong dal soup and stir-fried greens.</li></ul></div>
+                    </div>
+                </div>
+
+                <!-- NON-VEG PLAN -->
+                <div id="plan-nonveg" class="diet-plan-content">
+                    <div class="day-selector">
+                        <button class="day-btn active hover-target" data-day="nv1">Day 1</button>
+                        <button class="day-btn hover-target" data-day="nv2">Day 2</button>
+                        <button class="day-btn hover-target" data-day="nv3">Day 3</button>
+                        <button class="day-btn hover-target" data-day="nv4">Day 4</button>
+                        <button class="day-btn hover-target" data-day="nv5">Day 5</button>
+                        <button class="day-btn hover-target" data-day="nv6">Day 6</button>
+                        <button class="day-btn hover-target" data-day="nv7">Day 7</button>
+                    </div>
+
+                    <div class="day-details">
+                        <!-- Non-Veg Day 1 -->
+                        <div class="day-card active" id="nv1">
+                            <h3>Day 1: Iron Foundation</h3>
+                            <ul>
+                                <li><strong>Breakfast:</strong> 4 whole eggs scrambled, 2 slices whole-wheat toast, 1/2 avocado.</li>
+                                <li><strong>Mid-Morning:</strong> Whey protein shake.</li>
+                                <li><strong>Lunch:</strong> 200g Grilled chicken breast, jasmine rice, steamed broccoli.</li>
+                                <li><strong>Pre-Workout:</strong> Banana and black coffee.</li>
+                                <li><strong>Post-Workout:</strong> Whey protein isolate and gummy bears (fast carbs).</li>
+                                <li><strong>Dinner:</strong> 200g Baked salmon, roasted asparagus, sweet potato mash.</li>
+                            </ul>
+                        </div>
+                        <!-- Non-Veg Day 2 -->
+                        <div class="day-card" id="nv2">
+                            <h3>Day 2: Lean Mass</h3>
+                            <ul>
+                                <li><strong>Breakfast:</strong> Oatmeal with 1 scoop whey protein, blueberries.</li>
+                                <li><strong>Mid-Morning:</strong> Handful of almonds, 2 hard-boiled eggs.</li>
+                                <li><strong>Lunch:</strong> Turkey meatballs with whole-wheat pasta and marinara.</li>
+                                <li><strong>Pre-Workout:</strong> Rice cakes with honey.</li>
+                                <li><strong>Post-Workout:</strong> Whey protein shake.</li>
+                                <li><strong>Dinner:</strong> Lean steak (sirloin), mixed green salad, quinoa.</li>
+                            </ul>
+                        </div>
+                        <!-- Non-Veg Day 3 to 7 structured -->
+                        <div class="day-card" id="nv3"><h3>Day 3: Shred Protocol</h3><ul><li><strong>Breakfast:</strong> 6 egg whites, 1 whole egg omelet with spinach.</li><li><strong>Lunch:</strong> Tuna salad with olive oil and cucumber slices.</li><li><strong>Dinner:</strong> Grilled tilapia, green beans, brown rice.</li></ul></div>
+                        <div class="day-card" id="nv4"><h3>Day 4: Performance Focus</h3><ul><li><strong>Breakfast:</strong> Greek yogurt with whey protein and walnuts.</li><li><strong>Lunch:</strong> Chicken thigh curry with cauliflower rice.</li><li><strong>Dinner:</strong> Pork tenderloin, roasted Brussels sprouts, potatoes.</li></ul></div>
+                        <div class="day-card" id="nv5"><h3>Day 5: Heavy Lifting Fuel</h3><ul><li><strong>Breakfast:</strong> 2 whole eggs, turkey bacon, oatmeal.</li><li><strong>Lunch:</strong> Beef mince (90/10) with black beans and rice.</li><li><strong>Dinner:</strong> Grilled chicken wrap with whole wheat tortilla, avocado.</li></ul></div>
+                        <div class="day-card" id="nv6"><h3>Day 6: Primal Recovery</h3><ul><li><strong>Breakfast:</strong> Protein pancakes (whey, egg, oats).</li><li><strong>Lunch:</strong> Salmon sashimi or baked salmon bowl with edamame.</li><li><strong>Dinner:</strong> Bison or lean beef burger (no bun) with side salad.</li></ul></div>
+                        <div class="day-card" id="nv7"><h3>Day 7: Growth & Rest</h3><ul><li><strong>Breakfast:</strong> Smoked salmon on Ezekiel bread.</li><li><strong>Lunch:</strong> Chicken breast and sweet potato bake.</li><li><strong>Dinner:</strong> Lean white fish, large portion of roasted vegetables.</li></ul></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Body Parts Section -->
+    <section id="anatomy" class="anatomy-section dark-bg">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Target <span>Anatomy</span></h2>
+                <p>Click a muscle group to view the recommended high-hypertrophy exercises.</p>
+            </div>
+            <div class="anatomy-grid reveal">
+                <div class="anatomy-card hover-target">
+                    <i class="fa-solid fa-child-reaching"></i>
+                    <h3>Chest & Pecs</h3>
+                    <div class="hover-info">
+                        <p><strong>Primary:</strong> Flat Bench Press (4x8-10)</p>
+                        <p><strong>Secondary:</strong> Incline DB Press (3x10-12)</p>
+                        <p><strong>Isolation:</strong> Cable Flyes (3x15)</p>
+                    </div>
+                </div>
+                <div class="anatomy-card hover-target">
+                    <i class="fa-solid fa-person-walking"></i>
+                    <h3>Back & Lats</h3>
+                    <div class="hover-info">
+                        <p><strong>Primary:</strong> Deadlifts (4x5)</p>
+                        <p><strong>Secondary:</strong> Lat Pulldown (3x10-12)</p>
+                        <p><strong>Isolation:</strong> Barbell Rows (3x10)</p>
+                    </div>
+                </div>
+                <div class="anatomy-card hover-target">
+                    <i class="fa-solid fa-person-running"></i>
+                    <h3>Legs & Glutes</h3>
+                    <div class="hover-info">
+                        <p><strong>Primary:</strong> Barbell Squats (4x8)</p>
+                        <p><strong>Secondary:</strong> Leg Press (3x12)</p>
+                        <p><strong>Isolation:</strong> Leg Extensions (3x15)</p>
+                    </div>
+                </div>
+                <div class="anatomy-card hover-target">
+                    <i class="fa-solid fa-hand-fist"></i>
+                    <h3>Arms (Bi/Tri)</h3>
+                    <div class="hover-info">
+                        <p><strong>Biceps:</strong> Barbell Curls (3x10)</p>
+                        <p><strong>Triceps:</strong> Skullcrushers (3x10)</p>
+                        <p><strong>Finisher:</strong> Cable Pushdowns (3x15)</p>
+                    </div>
+                </div>
+                <div class="anatomy-card hover-target">
+                    <i class="fa-solid fa-dumbbell"></i>
+                    <h3>Shoulders</h3>
+                    <div class="hover-info">
+                        <p><strong>Primary:</strong> OHP (4x8)</p>
+                        <p><strong>Secondary:</strong> Lateral Raises (4x15)</p>
+                        <p><strong>Rear Delt:</strong> Face Pulls (3x15)</p>
+                    </div>
+                </div>
+                <div class="anatomy-card hover-target">
+                    <i class="fa-brands fa-superpowers"></i>
+                    <h3>Core</h3>
+                    <div class="hover-info">
+                        <p><strong>Upper:</strong> Weighted Crunches (3x15)</p>
+                        <p><strong>Lower:</strong> Hanging Leg Raises (3x12)</p>
+                        <p><strong>Obliques:</strong> Russian Twists (3x20)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment Mastery Section -->
+    <section id="equipment" class="equipment-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Equipment <span>Mastery</span></h2>
+                <p>Learn how to dominate the iron with proper form, mechanics, and AI-visualized setups.</p>
+            </div>
+            
+            <div class="equipment-list">
+                <!-- Equipment 1 -->
+                <div class="eq-item reveal">
+                    <div class="eq-image hover-target">
+                        <!-- High quality Unsplash placeholder representing AI-gen style high graphics -->
+                        <img src="https://images.unsplash.com/photo-1596356453261-0d265eb2d205?q=80&w=1000&auto=format&fit=crop" alt="Cable Machine AI visualization">
+                    </div>
+                    <div class="eq-content">
+                        <h3>The Cable Crossover Station</h3>
+                        <p class="eq-purpose"><strong>Target:</strong> Chest, Shoulders, Arms, Core</p>
+                        <p><strong>How to Use:</strong> Set pulleys to desired height. Select weight. Step forward to create tension, keep a slight bend in your elbows, and bring handles together in an arc motion.</p>
+                        <div class="eq-tips">
+                            <p><i class="fa-solid fa-check text-green"></i> <strong>Pro-Tip:</strong> Squeeze at the peak contraction for 1 second.</p>
+                            <p><i class="fa-solid fa-xmark text-red"></i> <strong>Avoid:</strong> Using your back to swing the weight forward.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Equipment 2 -->
+                <div class="eq-item reverse reveal">
+                    <div class="eq-image hover-target">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1000&auto=format&fit=crop" alt="Squat Rack AI visualization">
+                    </div>
+                    <div class="eq-content">
+                        <h3>Power Squat Rack</h3>
+                        <p class="eq-purpose"><strong>Target:</strong> Quads, Glutes, Hamstrings, Core</p>
+                        <p><strong>How to Use:</strong> Adjust J-hooks to shoulder height. Set safety pins slightly below your maximum depth. Step under the bar, rest it across your upper traps, brace your core, and lift.</p>
+                        <div class="eq-tips">
+                            <p><i class="fa-solid fa-check text-green"></i> <strong>Pro-Tip:</strong> Push through the mid-foot and heel, not the toes.</p>
+                            <p><i class="fa-solid fa-xmark text-red"></i> <strong>Avoid:</strong> Letting your knees cave inward (valgus collapse).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Equipment 3 -->
+                <div class="eq-item reveal">
+                    <div class="eq-image hover-target">
+                        <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=1000&auto=format&fit=crop" alt="Leg Press AI visualization">
+                    </div>
+                    <div class="eq-content">
+                        <h3>45-Degree Leg Press</h3>
+                        <p class="eq-purpose"><strong>Target:</strong> Quadriceps (lower placement), Glutes/Hamstrings (high placement)</p>
+                        <p><strong>How to Use:</strong> Sit securely in the sled. Place feet shoulder-width apart. Disengage the safety catches. Lower the weight slowly until knees are at 90 degrees, then press back up.</p>
+                        <div class="eq-tips">
+                            <p><i class="fa-solid fa-check text-green"></i> <strong>Pro-Tip:</strong> Control the eccentric (lowering) phase for maximum growth.</p>
+                            <p><i class="fa-solid fa-xmark text-red"></i> <strong>Avoid:</strong> NEVER lock out your knees at the top of the movement.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workout Techniques Section -->
+    <section id="techniques" class="techniques-section dark-bg">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Advanced <span>Techniques</span> & Planning</h2>
+                <p>Break through plateaus using scientifically proven training principles.</p>
+            </div>
+            
+            <div class="tech-grid reveal">
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-arrow-up-right-dots"></i></div>
+                    <h3>Progressive Overload</h3>
+                    <p>The core principle of muscle growth. Continuously increasing the demands on the musculoskeletal system to continually make gains in muscle size, strength, and endurance. Add weight, reps, or sets over time.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fa-regular fa-clock"></i></div>
+                    <h3>Time Under Tension (TUT)</h3>
+                    <p>Refers to the amount of time a muscle is held under strain during a set. Optimal TUT for hypertrophy is 30-40 seconds. Slow down your negative (eccentric) movements to 3-4 seconds per rep.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-angles-down"></i></div>
+                    <h3>Drop Sets</h3>
+                    <p>A technique where you perform a standard set to failure, immediately reduce the weight by 20-30%, and continue to failure again without resting. Excellent for maximizing muscle fiber exhaustion.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-pause"></i></div>
+                    <h3>Rest-Pause Training</h3>
+                    <p>Take a set to failure, rack the weight, rest for 10-15 seconds, and then perform a few more reps to failure. This allows you to perform more reps with a heavy weight, recruiting high-threshold motor units.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-box reveal">
+                <div class="contact-info">
+                    <h2>Join The <span>Legacy</span></h2>
+                    <p class="subtitle">Ready to transform? Drop your details and our elite coaches will contact you.</p>
+                    
+                    <ul class="info-list">
+                        <li><i class="fa-solid fa-location-dot"></i> 123 Iron Avenue, Muscle City, MC 90210</li>
+                        <li><i class="fa-solid fa-phone"></i> +1 (555) 987-6543</li>
+                        <li><i class="fa-solid fa-envelope"></i> elite@leegendmuscle.com</li>
+                        <li><i class="fa-solid fa-clock"></i> Mon-Sun: 24/7 Premium Access</li>
+                    </ul>
+
+                    <div class="social-links">
+                        <a href="#" class="hover-target"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="hover-target"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" class="hover-target"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="hover-target"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="leadForm">
+                        <div class="input-group">
+                            <input type="text" placeholder="Full Name" required class="hover-target">
+                        </div>
+                        <div class="input-group">
+                            <input type="email" placeholder="Email Address" required class="hover-target">
+                        </div>
+                        <div class="input-group">
+                            <select class="hover-target" required>
+                                <option value="" disabled selected>Select Your Primary Goal</option>
+                                <option value="hypertrophy">Muscle Hypertrophy (Size)</option>
+                                <option value="fatloss">Fat Loss & Shredding</option>
+                                <option value="strength">Power & Strength</option>
+                                <option value="endurance">Athletic Endurance</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <textarea rows="4" placeholder="Any specific requirements or injuries?" class="hover-target"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary hover-target w-100">Submit Application</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Leegend Muscle Factory. All Rights Reserved. Engineered for Greatness.</p>
+        </div>
+    </footer>
+
+    <!-- Script Link -->
+    <script src="script.js"></script>
+</body>
+</html>
